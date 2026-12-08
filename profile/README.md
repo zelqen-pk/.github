@@ -1,6 +1,5 @@
 <div align="center">
   <img src="banner.png" alt="Zelqen Banner" width="100%">
-<img src="logo.jpg" alt="Zelqen Logo" width="180">
 
 # ZELQEN
 
