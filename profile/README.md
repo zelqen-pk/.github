@@ -35,23 +35,29 @@ We help businesses simplify operations, improve productivity, and achieve digita
 
 ## Featured Projects
 
-### Zelqen ERP
-A comprehensive retail and wholesale business management system.
+### OPTI HIRE — AI Career Platform
 
-- POS & Barcode Billing
-- Inventory Management
-- Customer & Supplier Management
-- Financial Reporting
-- Returns & Exchanges
+<a href="https://github.com/zelqen-pk/OptiHire-Showcase">
+  <img src="https://raw.githubusercontent.com/zelqen-pk/OptiHire-Showcase/main/banner.png" width="100%">
+</a>
 
-### Shah Green Town ERP
-A real estate and property management solution.
+AI-powered CV generation, ATS scoring, cover letters, and smart job recommendations.
 
-- Customer & Plot Management
-- Bookings & Installments
-- Broker Management
-- Financial Reports
-- Customer Ledgers
+[Explore Project](https://github.com/zelqen-pk/OptiHire-Showcase) | [Watch Demo](https://github.com/zelqen-pk/OptiHire-Showcase/releases)
+
+---
+
+### Real Estate ERP
+
+<a href="https://github.com/zelqen-pk/Real-Estate-ERP-Showcase">
+  <img src="https://raw.githubusercontent.com/zelqen-pk/Real-Estate-ERP-Showcase/main/banner.png" width="100%">
+</a>
+
+Comprehensive property management, bookings, installments, customer ledgers, and financial reporting.
+
+[Explore Project](https://github.com/zelqen-pk/Real-Estate-ERP-Showcase) | [Product Releases](https://github.com/zelqen-pk/Real-Estate-ERP-Showcase/releases)
+
+---
 
 [Explore Project](https://github.com/zelqen-pk/Shah-Green-Town-Demo)
 
