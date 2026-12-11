@@ -34,7 +34,20 @@ We help businesses simplify operations, improve productivity, and achieve digita
 | Business Automation | Digital Workflow Solutions |
 
 ## Featured Projects
+---
 
+## ZELQEN ERP & POS
+
+Complete offline business management solution for
+retail stores, supermarkets and wholesale businesses.
+
+<a href="https://github.com/zelqen-pk/Zelqen-ERP-Showcase">
+  <img src="https://raw.githubusercontent.com/zelqen-pk/Zelqen-ERP-Showcase/main/banner.png" width="100%" alt="ZELQEN ERP & POS">
+</a>
+
+[Explore Software Portfolio](https://github.com/zelqen-pk/Zelqen-ERP-Showcase)
+
+---
 ### OPTI HIRE — AI Career Platform
 
 <a href="https://github.com/zelqen-pk/OptiHire-Showcase">
